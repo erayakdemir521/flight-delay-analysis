@@ -1,0 +1,57 @@
+ORIGIN_AIRPORT,name,flights,median_dep_delay,delayed_pct
+BWI,Baltimore-Washington International Airport,92548,0.0,24.04
+MDW,Chicago Midway International Airport,86537,1.0,23.83
+ORD,Chicago O'Hare International Airport,304938,-1.0,23.34
+DAL,Dallas Love Field,64733,1.0,23.29
+HOU,William P. Hobby Airport,55960,0.0,23.23
+EWR,Newark Liberty International Airport,108190,-1.0,23.21
+MIA,Miami International Airport,74502,-1.0,22.58
+DEN,Denver International Airport,212035,0.0,22.17
+LGA,LaGuardia Airport (Marine Air Terminal),103539,-2.0,21.97
+PBI,Palm Beach International Airport,23955,-1.0,21.77
+DFW,Dallas/Fort Worth International Airport,253928,-1.0,21.36
+LAS,McCarran International Airport,144905,-1.0,21.06
+IAH,George Bush Intercontinental Airport,157611,-1.0,20.77
+LAX,Los Angeles International Airport,210162,-1.0,20.5
+JFK,John F. Kennedy International Airport (New York International Airport),100161,-1.0,20.49
+SFO,San Francisco International Airport,159974,-1.0,20.31
+OAK,Oakland International Airport,45739,0.0,20.23
+MCO,Orlando International Airport,118884,-1.0,20.22
+IAD,Washington Dulles International Airport,36735,-1.0,20.15
+FLL,Fort Lauderdale-Hollywood International Airport,78599,-1.0,20.12
+SJU,Luis Muñoz Marín International Airport,26328,-2.0,19.6
+STL,St. Louis International Airport at Lambert Field,50616,-1.0,18.92
+PHL,Philadelphia International Airport,71022,-2.0,18.65
+PHX,Phoenix Sky Harbor International Airport,158817,-1.0,18.32
+TPA,Tampa International Airport,68414,-2.0,18.15
+BNA,Nashville International Airport,50970,-1.0,18.08
+ABQ,Albuquerque International Sunport,20789,-2.0,18.06
+BOS,Gen. Edward Lawrence Logan International Airport,115308,-2.0,17.96
+RSW,Southwest Florida International Airport,28784,-3.0,17.67
+AUS,Austin-Bergstrom International Airport,45368,-1.0,17.57
+SAN,San Diego International Airport (Lindbergh Field),75612,-1.0,17.52
+ATL,Hartsfield-Jackson Atlanta International Airport,376836,-1.0,17.33
+RDU,Raleigh-Durham International Airport,34144,-2.0,17.09
+CMH,Port Columbus International Airport,25828,-2.0,17.03
+CLT,Charlotte Douglas International Airport,108794,-2.0,16.86
+SMF,Sacramento International Airport,40456,-1.0,16.71
+SJC,Norman Y. Mineta San José International Airport,41225,-2.0,16.61
+MSY,Louis Armstrong New Orleans International Airport,42046,-2.0,16.55
+DTW,Detroit Metropolitan Airport,117132,-2.0,16.47
+CVG,Cincinnati/Northern Kentucky International Airport,21431,-3.0,16.18
+MCI,Kansas City International Airport,41766,-2.0,16.08
+SAT,San Antonio International Airport,32061,-2.0,16.01
+CLE,Cleveland Hopkins International Airport,37060,-3.0,15.8
+DCA,Ronald Reagan Washington National Airport,78537,-3.0,15.65
+IND,Indianapolis International Airport,27482,-3.0,15.57
+MKE,General Mitchell International Airport,31882,-3.0,15.49
+SNA,John Wayne Airport (Orange County Airport),40330,-1.0,15.3
+SEA,Seattle-Tacoma International Airport,120818,-1.0,15.22
+BDL,Bradley International Airport,20145,-2.0,14.96
+MSP,Minneapolis-Saint Paul International Airport,121877,-2.0,14.67
+BUR,Bob Hope Airport (Hollywood Burbank Airport),20329,-2.0,14.4
+PIT,Pittsburgh International Airport,25858,-2.0,13.76
+PDX,Portland International Airport,51417,-3.0,13.0
+SLC,Salt Lake City International Airport,105568,-3.0,12.36
+OGG,Kahului Airport,22315,-3.0,11.32
+HNL,Honolulu International Airport,46764,-3.0,8.9
