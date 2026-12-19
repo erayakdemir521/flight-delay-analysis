@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flight-delay"
+version = "1.0.0"
+description = "What makes US domestic flights late: an analysis of 5.8M flights from 2015"
+requires-python = ">=3.11"
+dependencies = ["pandas", "pyarrow", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest]
+testpaths = ["tests"]
+pythonpath = ["src"]
